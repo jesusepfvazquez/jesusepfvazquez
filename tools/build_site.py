@@ -709,6 +709,19 @@ PRESENTATIONS = [
         "video": "https://youtu.be/LEBHiUieLOI",
     },
     {
+        "title": "Modeling Huntington disease progression on an anchored time scale",
+        "id": "anchored-time-scale",
+        "kind": "Research Seminar, Department of Biostatistics, Epidemiology and Informatics, Perelman School of Medicine, University of Pennsylvania, December 11, 2026",
+        "pdf": "anchored-time-scale-2026-slides.pdf",
+        "preview": "anchored-time-scale-preview.jpg",
+        "slides": "anchored-time-scale-2026-slides.pdf",
+        "text": ("Short talk on how Huntington disease severity changes in the years before the onset of mild cognitive "
+                 "impairment, using PREDICT-HD data. Time to onset anchors the time scale, but the age at onset is "
+                 "right-censored for most participants and censoring depends on the outcome. The talk shows why the "
+                 "complete case estimator is biased in that setting and presents corrections based on reweighting."),
+        "paper": "/research/#right-censored-covariates-and-confounders",
+    },
+    {
         "title": "When covariates are censored: methods motivated by Huntington disease",
         "id": "censored-covariates",
         "kind": "Research Seminar, Department of Biostatistics and Data Science, Wake Forest University School of Medicine, 2026",
@@ -1008,7 +1021,7 @@ def page_undergrads():
 
 
 TALK_GROUPS = [
-    ("research", "Research talks", "Methods for incomplete data and causal inference.", ["censored-covariates", "retreat", "compstat", "ibc", "t32"]),
+    ("research", "Research talks", "Methods for incomplete data and causal inference.", ["anchored-time-scale", "censored-covariates", "retreat", "compstat", "ibc", "t32"]),
     ("teaching", "Teaching and mentoring", "Class demonstrations and career talks for trainees.", ["binomial", "postdoc", "lab-values"]),
 ]
 
