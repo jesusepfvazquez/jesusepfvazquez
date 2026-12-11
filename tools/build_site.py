@@ -711,7 +711,7 @@ PRESENTATIONS = [
     {
         "title": "Modeling Huntington disease progression on an anchored time scale",
         "id": "anchored-time-scale",
-        "kind": "Research Seminar, Department of Biostatistics, Epidemiology and Informatics, Perelman School of Medicine, University of Pennsylvania, December 11, 2026",
+        "kind": "Research Talk, Department of Biostatistics, Epidemiology and Informatics, Perelman School of Medicine, University of Pennsylvania, December 11, 2026",
         "pdf": "anchored-time-scale-2026-slides.pdf",
         "preview": "anchored-time-scale-preview.jpg",
         "slides": "anchored-time-scale-2026-slides.pdf",
