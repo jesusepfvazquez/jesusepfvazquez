@@ -16,7 +16,7 @@
     ],
     "status": "upcoming",
     "url": "https://sites.google.com/view/enar-febw",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "One-day workshop held just before the ENAR Spring Meeting that introduces students to biostatistics careers. It ends with a graduate school and opportunities expo.",
     "citizenship": "notstated",
     "citizenship_note": "No citizenship requirement is posted for this free workshop. Travel award rules may differ."
@@ -40,7 +40,7 @@
     ],
     "status": "open",
     "url": "https://phs.weill.cornell.edu/research-collaboration/divisions-institutes/biostatistics/biostatistics-summer-internship",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Seven-week paid internship in biostatistics and data science at Weill Cornell Medicine in Manhattan. Interns receive training and do mentored research projects.",
     "citizenship": "some",
     "citizenship_note": "The page says the program is open to US citizens, permanent residents, and international students studying at US institutions. The page does not mention DACA, so ask the program."
@@ -64,7 +64,7 @@
     ],
     "status": "upcoming",
     "url": "https://hsph.harvard.edu/fellowship-special-program/biostatistics-computational-biology-summer-program/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Six-week program at the Harvard Chan School that introduces undergraduates to biostatistics and computational biology. It is not offered in 2027, and the next cycle is expected in 2028.",
     "citizenship": "citizens",
     "citizenship_note": "Limited to US citizens and permanent residents."
@@ -85,9 +85,9 @@
       "Data science",
       "Public health"
     ],
-    "status": "upcoming",
+    "status": "open",
     "url": "https://www.bu.edu/sph/about/departments/biostatistics/summer-institute-for-training-in-biostatistics",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "NHLBI-funded SIBS site that combines a five-week residential course in Boston with a remote group research project. Participants earn college credit.",
     "citizenship": "citizens",
     "citizenship_note": "Limited to US citizens and permanent residents."
@@ -110,7 +110,7 @@
     ],
     "status": "open",
     "url": "https://www.publichealth.columbia.edu/research/summer-institute-training-biostatistics-and-data-science-columbia",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "NIH-funded summer institute at Columbia Mailman with coursework and research in biostatistics and data science. Housing and travel are covered and participants earn college credit.",
     "citizenship": "notstated",
     "citizenship_note": "Citizenship rules are not stated on the program page. Ask the program."
@@ -156,7 +156,7 @@
     ],
     "status": "uncertain",
     "url": "https://isi-buds.ics.uci.edu/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Six-week NIH-funded institute at UC Irvine that trains undergraduates in biostatistics and data science through coursework and research. Housing and meals are free.",
     "citizenship": "notstated",
     "citizenship_note": "Citizenship rules are not stated on the program page. Ask the program."
@@ -168,8 +168,8 @@
     "type": "Summer program",
     "location": "Denver, CO",
     "deadline": null,
-    "deadline_note": "Page says applications are closed and program dates are TBA. Most recent dated info is from 2025. 2027 dates not posted; NHLBI funding for 2027 unconfirmed.",
-    "dates": "Dates to be announced. The last dates listed were May 29 to August 1, 2025.",
+    "deadline_note": "The page shows an Apply button and says applications are reviewed on a rolling basis. It gives no deadline and does not say whether 2027 applications are open. NHLBI funding for 2027 is not confirmed.",
+    "dates": "June 21 to July 31, 2027",
     "pay": "$2,000 food stipend + room and board at Lynx Crossing (CU Denver); tuition, fees, and travel covered",
     "eligibility": "US citizens or permanent residents; undergraduates or early graduate students (at least 2 years of undergrad preferred); some programming, probability, calculus, and linear algebra; about 20 students",
     "tags": [
@@ -179,7 +179,7 @@
     ],
     "status": "uncertain",
     "url": "https://coloradosph.cuanschutz.edu/education/departments/biostatistics-informatics/cosibs",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "NHLBI-funded residential summer institute in biostatistics and data science at CU Denver. Tuition, travel, and housing are covered.",
     "citizenship": "citizens",
     "citizenship_note": "Limited to US citizens and permanent residents."
@@ -247,7 +247,7 @@
     ],
     "status": "uncertain",
     "url": "https://www.utmb.edu/spph/department/of-biostatistics-data-science/programs-training",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Seven-week NHLBI-funded institute in Galveston with case-based instruction, computer labs, and mentored research. About 20 students per summer.",
     "citizenship": "citizens",
     "citizenship_note": "Limited to US citizens and permanent residents (some also accept US nationals)."
@@ -270,7 +270,7 @@
     ],
     "status": "uncertain",
     "url": "https://ysph.yale.edu/school-of-public-health/special-programs/big-data-summer-immersion-at-yale/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Six-week summer immersion in big data and biostatistics at the Yale School of Public Health, launched in 2025. Participants live in Yale's residential colleges.",
     "citizenship": "some",
     "citizenship_note": "Some spots are open to non-citizens. DACA eligibility is not stated; ask the program."
@@ -315,7 +315,7 @@
     ],
     "status": "open",
     "url": "https://www.med.umn.edu/education-training/graduate-programs/life-sciences-summer-undergraduate-research-program-lssurp",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week research program at the University of Minnesota across several life science areas, including heart, lung, and blood, and cancer. It prepares students for graduate study.",
     "citizenship": "citizens",
     "citizenship_note": "The page limits eligibility to US citizens and permanent residents and does not mention DACA, so ask the program."
@@ -361,7 +361,7 @@
     ],
     "status": "upcoming",
     "url": "https://www.btaa.org/srop",
-    "verified": "2026-12-07",
+    "verified": "2026-12-21",
     "summary": "Mentored summer research at Big Ten universities through a single application. It prepares undergraduates for PhD study.",
     "citizenship": "citizens",
     "citizenship_note": "Limited to US citizens and permanent residents (some also accept US nationals)."
@@ -384,7 +384,7 @@
     ],
     "status": "open",
     "url": "https://theleadershipalliance.org/summer-research-early-identification-program",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Paid summer research at member institutions such as Brown, Columbia, Harvard, Yale, and Penn. Students apply once to multiple sites.",
     "citizenship": "citizens",
     "citizenship_note": "Limited to US citizens, non-citizen nationals, and permanent residents; F-1 and asylum or refugee applicants are not eligible."
@@ -455,7 +455,7 @@
     ],
     "status": "open",
     "url": "https://ldi.upenn.edu/sumr/about",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Twelve-week paid research program at Penn in health services research, population health, and clinical epidemiology. It focuses on health equity.",
     "citizenship": "some",
     "citizenship_note": "The page says it does not sponsor international students, but accepts international students enrolled at a US college who can be sponsored by their home institution. DACA is not mentioned; ask the program."
@@ -476,7 +476,7 @@
     ],
     "status": "upcoming",
     "url": "https://www.cdc.gov/minority-health/student-programs/internships-fellowships.html",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "CDC-funded public health training delivered through seven partner institutions, each with its own application. The CDC page gives no stipend details.",
     "citizenship": "notstated",
     "citizenship_note": "Citizenship rules are not stated on the program page. Ask the program."
@@ -499,7 +499,7 @@
     ],
     "status": "open",
     "url": "https://www.stjude.org/education-training/predoctoral-training/internships/pediatric-oncology-education-poe-program.html",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Paid summer research at St. Jude in which Biostatistics and Computational Biology are listed participating departments. Group housing is free for students from outside Memphis.",
     "citizenship": "citizens",
     "citizenship_note": "The page limits eligibility to US citizens, non-citizen nationals, and permanent residents, and says a student visa is not enough. It does not mention DACA, so ask the program."
@@ -522,7 +522,7 @@
     ],
     "status": "open",
     "url": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/summer-program-in-cancer-research.html",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "NCI-sponsored 10-week cancer research program at MD Anderson. Computational and systems biology is cited as a faculty research strength.",
     "citizenship": "notstated",
     "citizenship_note": "Citizenship rules are not stated on the program page. Ask the program."
@@ -536,7 +536,7 @@
     "deadline": "2027-01-13",
     "deadline_note": "The page says 2027 applications opened Nov 16 and close Jan 13 at 11:59 pm CST. The year is not stated on the close date, so it is read as Jan 13, 2027.",
     "dates": "10 weeks, summer 2027 (exact dates not stated)",
-    "pay": "Up to $7,200 stipend covering living, housing, and travel",
+    "pay": "Up to $7,600 stipend covering living, housing, and travel",
     "eligibility": "Students finishing freshman, sophomore, or junior year by June 2027, or fifth-year seniors returning fall 2027; international students with valid visa eligible; physics, math, and CS students especially encouraged",
     "tags": [
       "Life sciences",
@@ -545,7 +545,7 @@
     ],
     "status": "open",
     "url": "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/cprit-cure.html",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Paid 10-week cancer research program at MD Anderson open to undergraduates of all majors, with a stated interest in quantitative backgrounds. International students with a valid visa are eligible.",
     "citizenship": "some",
     "citizenship_note": "International students may apply if they hold a current visa through the whole program. DACA is not mentioned; ask the program."
@@ -569,7 +569,7 @@
     ],
     "status": "open",
     "url": "https://fredhutch.org/en/education-training/undergraduate-students/summer-undergraduate-research-program.html",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Nine-week paid research program at Fred Hutch. Placements include statistical and epidemiological work in Public Health Sciences and computational research in other divisions.",
     "citizenship": "citizens",
     "citizenship_note": "Limited to US citizens and permanent residents."
@@ -592,7 +592,7 @@
     ],
     "status": "upcoming",
     "url": "https://amgenscholars.com/us-program",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Summer research at 14 US host sites including Johns Hopkins, UNC Chapel Hill, Duke, Columbia, Harvard, and Yale. A national symposium is included.",
     "citizenship": "citizens",
     "citizenship_note": "The page limits eligibility to US citizens and permanent residents and does not mention DACA, so ask the program."
@@ -614,7 +614,7 @@
     ],
     "status": "uncertain",
     "url": "https://mathstats.uncg.edu/statistics-reu/reu-2026/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week NSF REU in computational statistics and machine learning for complex data. Funding for the next cycle is pending at NSF.",
     "citizenship": "citizens",
     "citizenship_note": "Limited to US citizens and permanent residents."
@@ -637,7 +637,7 @@
     ],
     "status": "upcoming",
     "url": "https://www.vanderbilt.edu/biostatistics-graduate/internships2026",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Six-week biostatistics internship run by Vanderbilt's Department of Biostatistics, now in its fifth year. Housing is not included.",
     "citizenship": "citizens",
     "citizenship_note": "Limited to US citizens and permanent residents."
@@ -659,7 +659,7 @@
     ],
     "status": "open",
     "url": "https://ctsi.duke.edu/duke-supporting-undergraduate-research-experiences-sure-program-2026",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week mentored research program at Duke focused on cardiovascular research and medicine. It ends with a symposium.",
     "citizenship": "some",
     "citizenship_note": "Some spots are open to non-citizens. DACA eligibility is not stated; ask the program."
@@ -682,7 +682,7 @@
     ],
     "status": "open",
     "url": "https://www.broadinstitute.org/bsrp",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Nine-week research program at the Broad Institute with computational or experimental projects. Areas include population genetics, data sciences, and machine learning.",
     "citizenship": "some",
     "citizenship_note": "The page requires US work authorization and does not sponsor visas. It does not mention DACA, so ask the program."
@@ -704,7 +704,7 @@
     ],
     "status": "open",
     "url": "https://www.jax.org/ssp",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week independent research program in genetics and genomics at JAX. Bar Harbor is residential and Farmington is not.",
     "citizenship": "notstated",
     "citizenship_note": "Citizenship rules are not stated on the program page. Ask the program."
@@ -727,7 +727,7 @@
     ],
     "status": "open",
     "url": "https://cshl.edu/education/undergraduate-research-program",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Summer research at CSHL with a Bioinformatics and Computational Neuroscience track. Computational mentors work in genomics and machine learning.",
     "citizenship": "some",
     "citizenship_note": "Some spots are open to non-citizens who study at a US college on a student visa. DACA is not mentioned; ask the program."
@@ -749,7 +749,7 @@
     ],
     "status": "open",
     "url": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/admissions/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week paid biomedical research fellowship at three Mayo Clinic campuses. Fellows choose a research area and are matched with a mentor.",
     "citizenship": "some",
     "citizenship_note": "Some spots are open to non-citizens. DACA eligibility is not stated; ask the program."
@@ -771,7 +771,7 @@
     ],
     "status": "upcoming",
     "url": "https://elcentro.unm.edu/programs/el-puente-research-fellowship/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Year-long research fellowship at UNM that pairs students with faculty and graduate mentors to prepare for graduate school. It includes graduate school visits during spring break. Prior research experience is not required.",
     "citizenship": "all",
     "citizenship_note": "Open regardless of immigration status, including DACA and undocumented students."
@@ -820,7 +820,7 @@
     ],
     "status": "open",
     "url": "https://www.med.upenn.edu/research-trainee-affairs/suip/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week paid research internship at Penn Medicine across the biomedical sciences. Epidemiology and biostatistics is one of the research areas, and applicants interested in biostatistics can say so on the application."
   },
   {
@@ -843,7 +843,7 @@
     ],
     "status": "upcoming",
     "url": "https://www.cientificolatino.com/gsmi",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Free one-on-one mentoring for students applying to STEM graduate programs, with feedback on application materials, mock interviews, and webinars. I mentor students through this program."
   },
   {
@@ -866,7 +866,7 @@
     ],
     "status": "open",
     "url": "https://www.mcw.edu/education/graduate-school/prospective-students/summer-program-for-undergraduate-research",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week research program at the Medical College of Wisconsin with about 35 students each summer. Participating units include Epidemiology and the Center for Patient Care and Outcomes Research."
   },
   {
@@ -885,7 +885,7 @@
     ],
     "status": "open",
     "url": "https://www.uclaphscholars.org/application",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Eight-week public health program in Los Angeles. Scholars spend three days a week on projects with community groups and health agencies and two days in workshops.",
     "citizenship": "all",
     "citizenship_note": "The page lists DACA recipients as eligible. It does not say whether other undocumented students qualify; ask the program."
@@ -909,7 +909,7 @@
     ],
     "status": "open",
     "url": "https://www.fredhutch.org/en/education-training/teachers-students/high-school-undergraduate-students/seattlestatsummer.html",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Eight-week paid program in statistics and data science at Fred Hutch in Seattle. Students work in person three days a week and need no prior experience.",
     "citizenship": "notstated",
     "citizenship_note": "The page says the program cannot accept international students but does not define other rules. Email the program before applying."
@@ -981,7 +981,7 @@
     ],
     "status": "open",
     "url": "https://oge.mit.edu/msrp/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Nine-week research internship with MIT faculty across all five schools and the Schwarzman College of Computing. Interns attend weekly professional development seminars, write a research paper and a graduate school statement, and present a poster."
   },
   {
@@ -1002,7 +1002,7 @@
     ],
     "status": "open",
     "url": "https://www.mskcc.org/education-training/high-school-college/computational-biology-summer-program-cbsp",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week NCI-funded research program for computer science and applied math undergraduates interested in biomedicine. Students work with faculty at MSK, Weill Cornell, or Rockefeller. They attend seminars and present a poster at the end.",
     "citizenship": "notstated",
     "citizenship_note": "The page says \"domestic\" undergraduates but does not define it or address visa status or DACA, so ask the program."
@@ -1025,7 +1025,7 @@
     ],
     "status": "open",
     "url": "https://legacy.slmath.org/msri_ups/1211",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Summer research program in statistical models applied to real data using R. Projects cover epidemiological statistics, education statistics, and labor economics.",
     "citizenship": "notstated",
     "citizenship_note": "The page does not address citizenship or DACA, so ask the program."
@@ -1047,7 +1047,7 @@
     ],
     "status": "open",
     "url": "https://hiprc.org/training/undergrad-grad/insight/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Eight-week paid research program on injury and violence prevention, supported by NICHD. Students are matched with a University of Washington health sciences mentor.",
     "citizenship": "all",
     "citizenship_note": "The page says non-citizens may apply if they are on a student visa or have DACA status and can work in the US; undocumented students without work authorization are not addressed, so ask the program."
@@ -1071,7 +1071,7 @@
     ],
     "status": "upcoming",
     "url": "https://school.wakehealth.edu/research/institutes-and-centers/center-for-artificial-intelligence-research/calibir-summer-research-internship",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week paid internship in biomedical AI and data science at Wake Forest School of Medicine. Focus areas include machine learning, biomedical informatics, and public health.",
     "citizenship": "some",
     "citizenship_note": "The page says US citizens, nationals, and permanent residents may apply, and J-1 and F-1 students may apply for limited spots. DACA is not mentioned, so ask the program."
@@ -1095,7 +1095,7 @@
     ],
     "status": "open",
     "url": "https://hsph.harvard.edu/fellowship-special-program/biological-sciences-undergraduate-summer-internship/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "This is an eight-week summer internship in public health labs at the Harvard Chan School. Students do mentored research on public health problems. The program covers a stipend, travel and housing. Decisions are expected by early March 2027."
   },
   {
@@ -1117,7 +1117,7 @@
     ],
     "status": "upcoming",
     "url": "https://www.smu.edu/provost/saes/academic-enrichment/engaged-learning/research/research-experiences-undergraduates/data-science-reu",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "This NSF-funded REU uses data science on public interest questions. Students start with a short Python bootcamp. Then they join small teams with SMU faculty mentors. Students from other schools can apply."
   },
   {
@@ -1138,9 +1138,9 @@
       "Public health",
       "Any STEM"
     ],
-    "status": "upcoming",
+    "status": "open",
     "url": "https://injury.research.chop.edu/training-opportunities/research-experiences-undergraduates",
-    "verified": "2026-12-07",
+    "verified": "2026-12-21",
     "summary": "This is a 10-week paid research program on injury prevention. Project areas include population science and statistics, along with engineering, behavioral science and education. Students work with CHOP mentors."
   },
   {
@@ -1161,7 +1161,7 @@
     ],
     "status": "uncertain",
     "url": "https://phs.weill.cornell.edu/research-collaboration/divisions-institutes/epidemiology/epidemiology-internship-program",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "This is a summer internship in epidemiology and population health at Weill Cornell. Interns work full time with hands-on research experience. The 2026 round has closed. Check the page for the next round."
   },
   {
@@ -1185,7 +1185,7 @@
     ],
     "status": "open",
     "url": "https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/quantitative-sciences-summer-undergraduate-research-experience-qsure",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week paid research internship at Memorial Sloan Kettering for undergraduates interested in quantitative sciences. Each student is paired with a faculty mentor in epidemiology and biostatistics."
   },
   {
@@ -1208,7 +1208,7 @@
     ],
     "status": "open",
     "url": "https://www.jefferson.edu/academics/colleges-schools-institutes/skmc/departments/pharmacology/biostatistics/educational.html",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Paid summer internship in the Division of Biostatistics and Bioinformatics. Each intern works directly with a faculty member on a biostatistics or bioinformatics project."
   },
   {
@@ -1230,7 +1230,7 @@
     ],
     "status": "open",
     "url": "https://morehouse.edu/academics/programs/summer-academy/project-imhotep",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Eleven-week paid public health internship with mentors in Atlanta and Washington, DC. Interns earn six credit hours and 35 are chosen."
   },
   {
@@ -1251,7 +1251,7 @@
     ],
     "status": "open",
     "url": "https://www.kennedykrieger.org/training/programs/center-for-excellence-in-public-health-leadership/mchc-rise-up",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "CDC-funded public health program with clinical, research and community experiences. Scholars focus on health promotion and developmental disabilities and present their work at the end."
   },
   {
@@ -1272,7 +1272,7 @@
     ],
     "status": "open",
     "url": "https://www.publichealth.pitt.edu/academics/other-undergraduate-opportunities/pitt-public-health-undergraduate-scholars-program",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Eight-week residential public health program with internship placements, classes and mentoring across Pittsburgh. Scholars also attend the APHA meeting."
   },
   {
@@ -1294,7 +1294,7 @@
     ],
     "status": "open",
     "url": "https://www.healtheffects.org/research/funding/fellowship",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week paid environmental health research fellowship placed with a mentor at a US research institution. The page lists data analysis and modeling among possible work, and the 2027 session is the fifth year."
   },
   {
@@ -1317,7 +1317,7 @@
     ],
     "status": "open",
     "url": "https://hpc.uwec.edu/explore-opportunities/nsf-reu/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Nine-week NSF REU with five tracks. Two fit this list: a bioinformatics project on sequence analysis of evolution, and a computer science track on machine learning for healthcare. Participants receive a stipend, housing, food and travel funds."
   },
   {
@@ -1340,7 +1340,7 @@
     ],
     "status": "open",
     "url": "https://www.utc.edu/engineering-and-computer-science/programs/undergraduate-programs/computer-science-and-engineering/research/icompbio-reu",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week NSF REU in computational biology with joint computer science and biology mentors. Remote participation and flexible schedules can be arranged."
   },
   {
@@ -1361,7 +1361,7 @@
     ],
     "status": "upcoming",
     "url": "https://hajim.rochester.edu/dsc/undergraduate/reu.html",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Summer research program on computational methods for music, media and cognition at the University of Rochester. Applications go through NSF ETAP and the page gives a Feb 3, 2027 deadline."
   },
   {
@@ -1383,7 +1383,7 @@
     ],
     "status": "upcoming",
     "url": "https://www.iit.edu/research/student-research/sure-summer-undergraduate-research-experience",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Ten-week summer research experience in data science and computational mathematics at Illinois Tech. The school confirms it will host the program in summer 2027, with projects and dates still to come."
   },
   {
@@ -1405,7 +1405,7 @@
     ],
     "status": "open",
     "url": "https://www.ohsu.edu/diversity-equity-inclusion-belonging/equity-research-program",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Interns work on a faculty project in a Biomedical, Dental, Medicine or Public Health track. The Public Health track needs a letter from a college health sciences professor. Work is onsite or remote depending on the placement."
   },
   {
@@ -1427,7 +1427,7 @@
     ],
     "status": "open",
     "url": "https://www.seattlechildrens.org/research/centers-programs/science-education-department/summer-scholars-program/",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "Scholars do mentored research in biomedical sciences, behavioral health, public health or a related STEM field. The page does not list specific data science projects."
   },
   {
@@ -1449,7 +1449,99 @@
     ],
     "status": "upcoming",
     "url": "https://phoenixmed.arizona.edu/bmi/summer-internship",
-    "verified": "2026-12-14",
+    "verified": "2026-12-21",
     "summary": "A small cohort of interns does biomedical informatics and AI research remotely. The page says interns are paid and tells applicants to contact the coordinator for details."
+  },
+  {
+    "id": "pitt-tecbio-reu-2027",
+    "title": "TECBio REU: Training and Experimentation in Computational Biology",
+    "org": "University of Pittsburgh",
+    "type": "REU",
+    "location": "Pittsburgh, PA",
+    "deadline": "2027-02-15",
+    "deadline_note": "The page says 2027 applications are open and the deadline is February 15, 2027.",
+    "dates": "May 24 to July 30, 2027 (10 weeks)",
+    "pay": "$6,250 stipend paid monthly; the page also says housing and travel are provided, with travel reimbursed up to $500. No fees are listed.",
+    "eligibility": "Undergraduates with at least one semester of full-time study left after the program. Seniors can apply if they will continue for another semester.",
+    "citizenship": "citizens",
+    "citizenship_note": "The FAQ says applicants must be US citizens or permanent residents and that no exceptions are made. It does not mention DACA or undocumented students, so ask the program.",
+    "tags": [
+      "Computational biology",
+      "Life sciences",
+      "Data science"
+    ],
+    "status": "open",
+    "url": "https://www.tecbioreu.pitt.edu/",
+    "verified": "2026-12-21",
+    "summary": "Ten-week summer research program in computational biology at the University of Pittsburgh. Students join a research mentor and receive a stipend. The AAMC database lists it."
+  },
+  {
+    "id": "utah-spur-2027",
+    "title": "Summer Program for Undergraduate Research (SPUR)",
+    "org": "University of Utah Office of Undergraduate Research",
+    "type": "Summer program",
+    "location": "Salt Lake City, UT",
+    "deadline": "2027-01-24",
+    "deadline_note": "The page says applications are due January 24, 2027. It also says 2027 projects are coming soon, so check whether a data or health project is posted.",
+    "dates": "May 17 to July 29, 2027 (10 weeks, 35 to 40 hours per week)",
+    "pay": "$5,000 stipend before taxes. Students who want on-campus housing pay $250 and the program covers the rest of the housing cost.",
+    "eligibility": "Degree-seeking undergraduates enrolled in Fall 2027, age 18 or older by May 18, 2027. Applicants do not need to be University of Utah students. Open to many fields, so project topics vary.",
+    "citizenship": "notstated",
+    "citizenship_note": "The page does not address citizenship, DACA or undocumented students, so ask the program.",
+    "tags": [
+      "Any STEM",
+      "Life sciences",
+      "Data science",
+      "Public health"
+    ],
+    "status": "open",
+    "url": "https://our.utah.edu/research-scholarship-opportunities/spur/",
+    "verified": "2026-12-21",
+    "summary": "Ten-week paid research program run by the Utah undergraduate research office. Students work full time with a faculty mentor and present a poster at the end. Projects cover many fields, so look for data or health projects."
+  },
+  {
+    "id": "arizona-phire-2027",
+    "title": "PHIRE: Place-Based Health Informatics Research Education",
+    "org": "University of Arizona",
+    "type": "Campus program",
+    "location": "Tucson, AZ",
+    "deadline": "2027-01-04",
+    "deadline_note": "The page gives a priority deadline of January 4, 2027. It does not say whether applications close after that.",
+    "dates": "Orientation May 17, 2027. Summer training May 18 to August 6, 2027, then part-time research in Fall 2027.",
+    "pay": "Up to $6,000 at $15 per hour (30 hours per week in summer, 5 per week in fall). No fees are listed.",
+    "eligibility": "University of Arizona students enrolled in Fall 2027 who will have finished at least two years of a bachelor's or associate degree by May 2027. Interested in health research and graduate study.",
+    "citizenship": "some",
+    "citizenship_note": "The page says this federally funded program primarily supports US citizens and refers international students to other programs. It does not mention DACA or undocumented students, so ask the program.",
+    "tags": [
+      "Data science",
+      "Public health",
+      "Life sciences"
+    ],
+    "status": "open",
+    "url": "https://phire.arizona.edu/apply",
+    "verified": "2026-12-21",
+    "summary": "Health informatics and data science research program funded by the National Library of Medicine. Students train in the summer and keep doing part-time research the next fall. Summer work is mostly in person."
+  },
+  {
+    "id": "texas-state-reu-acs-2027",
+    "title": "REU Site: Algebra, Combinatorics, and Statistics",
+    "org": "Texas State University Department of Mathematics",
+    "type": "REU",
+    "location": "San Marcos, TX",
+    "deadline": "2027-03-02",
+    "deadline_note": "The page gives March 2, 2027 as the deadline.",
+    "dates": "May 24 to July 16, 2027",
+    "pay": "$4,800 stipend plus travel support, a meal subsidy and a free dorm. No fees are listed.",
+    "eligibility": "Full-time undergraduates who will not have finished their bachelor's degree before the program ends.",
+    "citizenship": "citizens",
+    "citizenship_note": "The page says only US citizens and permanent residents can get funding, and others are accepted only in exceptional cases. It does not mention DACA, so ask the program.",
+    "tags": [
+      "Statistics",
+      "Any STEM"
+    ],
+    "status": "open",
+    "url": "https://summerreu.wp.txstate.edu/",
+    "verified": "2026-12-21",
+    "summary": "Math REU with project areas that include statistical analysis of biological data. Most other projects are in algebra and combinatorics. Students get a stipend, dorm housing and travel support."
   }
 ]
